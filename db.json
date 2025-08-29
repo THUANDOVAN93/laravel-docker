@@ -1,0 +1,8 @@
+{
+  "posts": [
+    { "id": 1, "title": "Hello World From DB" }
+  ],
+  "profile": {
+    "name": "User"
+  }
+}
